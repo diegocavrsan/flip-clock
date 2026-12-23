@@ -19,13 +19,13 @@ body{margin:0;background:var(--n);color:var(--c);font:400 18px/1.55 Jost,'Centur
 h1,h2,h3,.d{font-family:Bellefair,'Bodoni MT',Didot,Georgia,serif;font-weight:400;margin:0;letter-spacing:-.012em}.selo{height:auto}
 .mao{font-family:'La Belle Aurore','Segoe Script',cursive}
 p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
-.cr{background:var(--ar) url(img/p-cr.webp) 0 0/320px;color:var(--t)}.dk{background:var(--n) url(img/p-dk.webp) 0 0/320px}
+.cr{background:var(--ar) url(img/p-cr.webp) 0 0/320px;color:var(--t)}.te{background:var(--te) url(img/p-te.webp) 0 0/320px}.dk{background:var(--n) url(img/p-dk.webp) 0 0/320px}
 .folha{position:relative;z-index:2}
 /* borda de papel rasgado */
 .rg{position:absolute;left:0;width:100%;bottom:calc(100% - 1px);pointer-events:none;background:0 0/100% 100% no-repeat;aspect-ratio:400/92;background-image:var(--m)}
 .rg.h{aspect-ratio:400/120}.rg.vira{bottom:auto;top:-1px;transform:scaleY(-1)}
 @media(min-width:760px),(orientation:landscape){.rg{aspect-ratio:1440/170;background-image:var(--dd)}.rg.h{aspect-ratio:1440/205}}
-.r-h{--m:url(img/t-cr-h-m2.webp);--dd:url(img/t-cr-h.webp)}.r-a{--m:url(img/t-cr-a-m.webp);--dd:url(img/t-cr-a.webp)}.r-b{--m:url(img/t-cr-b-m.webp);--dd:url(img/t-cr-b.webp)}.r-dk{--m:url(img/t-dk-m.webp);--dd:url(img/t-dk.webp)}
+.r-h{--m:url(img/t-cr-h-m2.webp);--dd:url(img/t-cr-h.webp)}.r-a{--m:url(img/t-cr-a-m.webp);--dd:url(img/t-cr-a.webp)}.r-b{--m:url(img/t-cr-b-m.webp);--dd:url(img/t-cr-b.webp)}.r-te{--m:url(img/t-te-m.webp);--dd:url(img/t-te.webp)}.r-dk{--m:url(img/t-dk-m.webp);--dd:url(img/t-dk.webp)}
 .bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:1px solid #12343c73;border-radius:2px;background:none;color:inherit;font:400 17px/1 Jost,Arial,sans-serif;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .35s,color .35s}
 .bt:hover{background:#12343c14}.bt.ch{background:var(--te);border-color:var(--te);color:var(--c)}.bt.ch:hover{background:var(--n)}
 :focus-visible{outline:2px solid currentColor;outline-offset:4px}
@@ -55,7 +55,7 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 @media(min-width:760px),(orientation:landscape){.cenario img{object-position:50% 43.5%}#abre{margin-top:calc(-70svh - max(7svh,54px))}#abre .top{min-height:10svh;margin-top:-4.9vw}#abre h2{font-size:clamp(27px,2.8vw,48px)}#abre .top div{width:auto;display:flex;align-items:center;gap:48px}#abre .top .bt{margin:0}#abre .selo{width:14vw;left:7vw;top:-10.4vw}#hero .ct{font-size:18px}}
 @media(orientation:landscape){#hero h1{font-size:10.2vw}#hero h1 br{display:none}}
 #mesa{position:relative;width:min(100%,1120px);margin:auto;aspect-ratio:1060/960}
-#dentro{position:relative;padding-bottom:12vw}@media(min-width:760px){#dentro{padding-bottom:3vw}}
+#dentro{position:relative;padding-bottom:16vw}#convite{display:grid;justify-items:center;gap:14px;padding:26px var(--g) 0;text-align:center}#convite .mao{font-size:clamp(30px,3vw,46px);line-height:1.2}@media(min-width:760px){#dentro{padding-bottom:6vw}}
 </style>
 <header id="hero"><div class="cenario" data-k="0">
 <picture><source media="(orientation:landscape)" srcset="img/fundo-l.webp"><img src="img/fundo-v.webp" width="1205" height="2205" alt="" fetchpriority="high"></picture><div class="ceu"></div>
@@ -76,7 +76,8 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 <div class="imp" data-v="-.02" style="left:63%;top:55%;width:36%;--r:3deg"><img src="img/c-rio.webp" loading="lazy" width="760" height="708" alt=""></div>
 <div class="imp" data-v=".05" style="left:7%;top:4.5%;width:12%;--r:-28deg"><img src="img/fita.webp" loading="lazy" width="240" height="88" alt=""></div>
 <div class="imp" data-v="-.09" style="left:47%;top:35%;width:12%;--r:3deg"><img src="img/fita.webp" loading="lazy" width="240" height="88" alt=""></div>
-</div></div></div>
+</div>
+<div id="convite"><p class="mao">Qual é a música da entrada?</p><a class="bt" href="#roteiro">Montar o roteiro de vocês</a></div></div></div>
 
 <style>
 #dia{position:relative;height:430vh;height:430svh}
@@ -104,13 +105,13 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 #bio .fo{position:relative;aspect-ratio:760/720;width:100%;max-width:640px;margin:auto}
 #bio h2{font-size:clamp(38px,4.7vw,74px);line-height:1;text-wrap:balance}#bio p{max-width:31em;font-size:20px;margin-top:28px}#bio .mao{text-wrap:balance;font-size:34px;line-height:1.25;margin-top:34px}
 @media(min-width:900px){#bio{grid-template-columns:1fr 1.1fr;gap:6vw;align-items:center}#bio .fo{order:2}}
-#nomes-l{position:relative;padding:9vh 0 12vw}#nomes-l .in{max-width:1400px;margin:auto;padding:0 var(--g);position:relative}
+#nomes-l{position:relative;padding:9vh 0 30vw}#nomes-l .in{max-width:1400px;margin:auto;padding:0 var(--g);position:relative}
 #nomes-l h2{font-size:clamp(27px,8.2vw,48px);line-height:1;padding-right:43vw}
 #nomes-l .imp{right:2vw;top:-7vh;width:41vw;max-width:360px;left:auto}
 #nomes-l ul{list-style:none;margin:13vw 0 0;padding:0}#nomes-l li{white-space:nowrap;font-family:Bellefair,Didot,Georgia,serif;font-size:clamp(35px,6vw,60px);line-height:1.04;letter-spacing:-.015em;border-top:1px solid #ffffff38;padding:.2em 0 .16em}
 #nomes-l small{display:block;font:400 17px/1.4 Jost,Arial,sans-serif;letter-spacing:0;color:#B9C8C8}
-#mais{display:grid;gap:22px;margin-top:0;border-top:1px solid #ffffff38;padding-top:30px}
-@media(min-width:760px){#nomes-l{padding-bottom:4vw}#nomes-l h2 br{display:none}#nomes-l h2{padding-right:0;white-space:nowrap;font-size:clamp(38px,4.7vw,74px)}#nomes-l ul{margin-top:70px;padding-right:420px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}#nomes-l li{font-size:clamp(36px,3.4vw,54px);min-height:2.5em}#nomes-l .imp{right:var(--g)}#mais{grid-template-columns:repeat(3,1fr);gap:48px;margin-top:40px}}
+#insta{margin-top:44px}.bt.cl{border-color:#ffffff7a}.bt.cl:hover{background:#ffffff1a}#mais{display:grid;gap:22px;margin-top:0;border-top:1px solid #ffffff38;padding-top:30px}
+@media(min-width:760px){#nomes-l{padding-bottom:15vw}#nomes-l h2 br{display:none}#nomes-l h2{padding-right:0;white-space:nowrap;font-size:clamp(38px,4.7vw,74px)}#nomes-l ul{margin-top:70px;padding-right:420px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}#nomes-l li{font-size:clamp(36px,3.4vw,54px);min-height:2.5em}#nomes-l .imp{right:var(--g)}#mais{grid-template-columns:repeat(3,1fr);gap:48px;margin-top:40px}}
 @media(min-width:760px) and (max-width:1100px) and (min-height:501px){#nomes-l .imp{width:27vw}#nomes-l ul{padding-right:31vw;margin-top:60px;gap:0 28px}#nomes-l li{font-size:3.7vw}}
 </style>
 <section id="rio"><i class="rm"></i><picture><source media="(orientation:landscape)" srcset="img/rio.webp"><img src="img/rio-m.webp" loading="lazy" width="1080" height="1749" alt="Thiago caminha pela areia com o violão na mão, diante do mar e de uma montanha"></picture></section>
@@ -118,11 +119,87 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 <div class="imp" data-v="-.04" style="left:36%;top:0;width:66%;--r:1.5deg"><img src="img/b-ret.webp" loading="lazy" width="1100" height="1412" alt="Retrato de Thiago Caversan"></div>
 <div class="imp" data-v=".07" style="left:-3%;top:40%;width:46%;--r:-4deg"><img src="img/b-sor.webp" loading="lazy" width="700" height="848" alt="Thiago sorri enquanto toca violão"></div>
 <div class="imp" data-v=".07" style="left:12%;top:41.5%;width:16%;--r:-6deg"><img src="img/fita.webp" loading="lazy" width="240" height="88" alt=""></div></div>
-<div><h2>Criado entre o mar e as montanhas</h2><p>Cantor, compositor e multi-instrumentista, Thiago cresceu no Rio de Janeiro e vive em Curitiba. Há mais de dez anos, leva para o palco a leveza do luau e o cuidado de quem escreve as próprias canções.</p><p class="mao">Também compõe uma canção só de vocês.</p></div></div></section>
+<div><h2>Criado entre o mar e as montanhas</h2><p>Cantor, compositor e multi-instrumentista, Thiago cresceu no Rio de Janeiro e vive em Curitiba. Há mais de dez anos, leva para o palco a leveza do luau e o cuidado de quem escreve as próprias canções.</p><p class="mao">Também compõe uma canção só de vocês.</p></div></div><style>
+.sec{max-width:1400px;margin:auto;padding:0 var(--g)}.sec h2{font-size:clamp(36px,4.7vw,74px);line-height:1.02;text-wrap:balance}
+#traz{padding-bottom:28vw}@media(min-width:760px){#traz{padding-bottom:14vw}}#traz dl{margin:36px 0 0}#traz dl div{border-top:1px solid #12343c42;padding:22px 0;display:grid;gap:4px}#traz dt{font-family:Bellefair,Didot,Georgia,serif;font-size:28px;line-height:1.15}#traz dd{margin:0}
+@media(min-width:900px){#traz{display:grid;grid-template-columns:1fr 1.45fr;gap:6vw}#traz dl{margin:0}#traz dl div{grid-template-columns:1fr 1.15fr;gap:32px;align-items:baseline}}
+</style>
+<div id="traz" class="sec"><h2>O que só ele traz</h2><dl><div><dt>Som de banda, mesmo solo</dt><dd>Multi-instrumentista, cria camadas e texturas ao vivo.</dd></div><div><dt>Uma canção só de vocês</dt><dd>Escrita e produzida com a história do casal, e pode ser cantada no dia.</dd></div><div><dt>Do acústico à pista</dt><dd>O mesmo artista conduz o silêncio dos votos e a energia da festa.</dd></div><div><dt>Tudo sob medida</dt><dd>Cada música é escolhida com vocês, momento por momento.</dd></div><div><dt>Som bem cuidado</dt><dd>Assessoria técnica para a estrutura certa em cada espaço.</dd></div></dl></div></section>
 <section id="nomes-l" class="folha dk"><i class="rg r-dk"></i><div class="in"><h2>Já abriu <br>os shows de</h2>
 <div class="imp" data-v="-.05" style="--r:4deg"><img src="img/n-pra.webp" loading="lazy" width="840" height="1014" alt="Thiago na praia com o violão"></div>
 <ul><li>Oriente<small>para mais de 3 mil pessoas</small></li><li>Maskavo<small>em Curitiba</small></li><li>Gazu<small>do Dazaranha</small></li><li>Rafa Machado<small>ex-vocalista do Chimarruts</small></li></ul>
-<div id="mais"><p>Recordista de shows em uma única edição do Festival de Jazz da Ilha do Mel.</p><p>Tecladista no projeto solo de Marceleza, vocalista do Maskavo.</p><p>Trompetista na Disney World, em Orlando, com a banda marcial B.M.P.A.G., em 2007.</p></div></div></section>
+<div id="mais"><p>Recordista de shows em uma única edição do Festival de Jazz da Ilha do Mel.</p><p>Tecladista no projeto solo de Marceleza, vocalista do Maskavo.</p><p>Trompetista na Disney World, em Orlando, com a banda marcial B.M.P.A.G., em 2007.</p></div><p id="insta"><a class="bt cl" href="https://www.instagram.com/thiagocaversan" target="_blank" rel="noopener">Ver Thiago tocando no Instagram</a></p></div></section>
+
+<style>
+/* roteiro dos noivos */
+#roteiro{padding:7vh 0 30vw;scroll-margin-top:6vw}
+#roteiro .g{display:grid;gap:40px}
+#roteiro .in p{max-width:30em;margin-top:22px;font-size:1.08em}
+#papel{position:relative;background:#F8EFDC url(img/p-cr.webp) 0 0/320px;background-blend-mode:multiply;box-shadow:0 14px 34px #12343c2e,0 2px 6px #12343c26;padding:46px clamp(18px,4vw,54px) 34px;color:#2b2a33}
+#papel::before{content:"";position:absolute;left:50%;top:-15px;width:118px;height:34px;margin-left:-59px;background:url(img/fita.webp) 50%/100% 100%;transform:rotate(-2deg)}
+#papel h3{font-size:30px;line-height:1.1;color:var(--t);margin:30px 0 4px}#papel h3:first-child{margin-top:0}
+#papel ul{list-style:none;margin:0;padding:0}
+.mo{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:1fr 26px;gap:0 12px;align-items:center;min-height:68px;padding:10px 0 9px;border-bottom:1px solid #6d5a3c4d;-webkit-tap-highlight-color:transparent}
+.mo:focus-visible{outline:2px solid var(--t);outline-offset:3px}.mo b{font-weight:400;font-size:16px;line-height:1.3;color:#54503f}
+.mo span{grid-column:1;margin-top:3px;font-family:'La Belle Aurore','Segoe Script',cursive;font-size:27px;line-height:1.18;color:#1d3f8a;overflow-wrap:anywhere}.mo span.v{color:#6d5a3cb3}
+.mo i{grid-column:2;grid-row:1/3;width:26px;height:26px;position:relative;opacity:.65}.mo i::before,.mo i::after{content:"";position:absolute;left:5px;right:5px;top:12px;height:1.5px;background:var(--t)}.mo i::after{transform:rotate(90deg)}.mo.ok i::after{display:none}.mo.ok i::before{left:7px;right:auto;top:6px;width:14px;height:7px;background:none;border:solid var(--t);border-width:0 0 1.5px 1.5px;transform:rotate(-45deg)}.mo:hover i{opacity:1}
+#extra{display:grid;gap:30px}#extra fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:9px}#extra legend,#extra label.l{padding:0;margin-bottom:12px;font-size:1.08em;display:block}
+.op{position:relative;cursor:pointer}.op input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}.op .bt{min-height:46px;padding:0 18px}.op input:checked+.bt{background:var(--te);border-color:var(--te);color:var(--c)}.op input:focus-visible+.bt{outline:2px solid var(--t);outline-offset:3px}
+#nao{width:100%;max-width:26em;border:0;border-bottom:1.5px solid #12343c80;border-radius:0;background:none;color:#1d3f8a;font:400 27px/1.25 'La Belle Aurore','Segoe Script',cursive;padding:6px 0;-webkit-appearance:none;appearance:none}#nao:focus{outline:0;border-bottom-width:2.5px}#nao::placeholder{color:#12343c80;opacity:1}
+#acoes{display:flex;flex-wrap:wrap;gap:12px}#acoes .bt{min-height:58px;padding:0 28px}#roteiro .nt{font-size:16px;margin:0;max-width:32em}
+@media(min-width:760px){#roteiro{padding-bottom:16vw}}@media(min-width:900px){#roteiro .g{grid-template-columns:.86fr 1fr;gap:56px 7vw;align-items:start}#roteiro .lado{display:grid;gap:48px;position:sticky;top:9vh}#papel{transform:rotate(.5deg)}}
+@media(max-width:899px){#roteiro .lado{display:contents}#papel{order:2;margin:0 -8px}#extra{order:3}}
+@media(max-width:500px){#acoes .bt{width:100%}}
+/* folha de escolha */
+#folha{border:0;padding:0;margin:0;max-width:none;max-height:none;background:var(--ar) url(img/p-cr.webp) 0 0/320px;color:var(--t);position:fixed;inset:auto 0 0 0;width:100%;height:min(88vh,760px);height:min(88dvh,760px);box-shadow:0 -10px 50px #04191d59}
+#folha[open]{display:flex;flex-direction:column;animation:sobef .45s cubic-bezier(.2,.8,.2,1)}@keyframes sobef{from{transform:translateY(40px);opacity:0}}
+#folha::backdrop{background:#0b252c8c}
+#folha header{padding:22px var(--g) 14px;position:relative}#folha h3{font-size:36px;line-height:1.05;padding-right:52px}#folha header p{font-size:17px;line-height:1.4;margin-top:6px}
+#fecha{all:unset;cursor:pointer;position:absolute;right:calc(var(--g) - 12px);top:14px;width:48px;height:48px}#fecha::before,#fecha::after{content:"";position:absolute;left:13px;right:13px;top:23px;height:1.5px;background:var(--t);transform:rotate(45deg)}#fecha::after{transform:rotate(-45deg)}#fecha:focus-visible{outline:2px solid var(--t)}
+#busca{width:calc(100% - 2*var(--g));margin:0 var(--g);flex:none;height:54px;border:1px solid #12343c80;border-radius:2px;background:#fffdf8;color:var(--t);font:400 18px Jost,Arial,sans-serif;padding:0 16px;-webkit-appearance:none;appearance:none}#busca:focus{outline:2px solid var(--te);outline-offset:1px}#busca::placeholder{color:#12343c99;opacity:1}
+#lista{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:14px var(--g) 20px}#lista h4{font:400 16px/1.4 Jost,Arial,sans-serif;margin:12px 0 2px;color:#3e5b61}
+.it{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;border-bottom:1px solid #12343c26}.it>button:first-child{all:unset;box-sizing:border-box;cursor:pointer;padding:12px 0;min-height:60px;display:grid;align-content:center;-webkit-tap-highlight-color:transparent}.it>button:first-child:focus-visible{outline:2px solid var(--t)}
+.it b{font:400 22px/1.2 Bellefair,Didot,Georgia,serif}.it small{font-size:16px;line-height:1.35;color:#3e5b61}.it.ja b{color:#1d3f8a}.it.ja b::after{content:"  escolhida";font:400 15px Jost,Arial,sans-serif;color:#3e5b61}
+.pv{display:flex;align-items:center;gap:4px}.pv a{font-size:14px;color:#3e5b61;padding:14px 6px;text-underline-offset:3px;white-space:nowrap}.pl{all:unset;cursor:pointer;width:46px;height:46px;border:1px solid #12343c73;border-radius:50%;box-sizing:border-box;position:relative;flex:none}.pl::before{content:"";position:absolute;left:18px;top:14px;border:8px solid transparent;border-left:12px solid var(--t);border-right:0}.pl.on::before{border:0;left:15px;top:15px;width:14px;height:14px;background:linear-gradient(90deg,var(--t) 0 5px,transparent 5px 9px,var(--t) 9px)}.pl.cg{opacity:.4}.pl.sem{opacity:.25;cursor:default}.pl:focus-visible{outline:2px solid var(--t);outline-offset:2px}
+#folha footer{padding:12px var(--g) max(16px,env(safe-area-inset-bottom));border-top:1px solid #12343c26;display:flex;align-items:center;justify-content:space-between;gap:16px}#folha footer p{font-size:16px;line-height:1.35}#folha footer .bt{flex:none}
+@media(min-width:900px){#folha{inset:0 0 0 auto;width:520px;height:100%}#folha header{padding-top:38px}@keyframes sobef{from{transform:translateX(40px);opacity:0}}}
+#aviso{position:fixed;z-index:20;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--n);color:var(--c);padding:14px 22px;font-size:17px;line-height:1.35;opacity:0;visibility:hidden;transition:.4s;max-width:calc(100% - 40px)}#aviso.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+/* como funciona, vídeos, depoimentos e dúvidas */
+#passos{padding:8vh 0 30vw}@media(min-width:760px){#passos{padding-bottom:16vw}}#passos ol{list-style:none;margin:44px 0 0;padding:0;display:grid;gap:34px}#passos li{border-top:1px solid #ffffff52;padding-top:20px}#passos h3{font-size:32px;line-height:1.1;margin-bottom:10px}#passos p{max-width:26em}
+@media(min-width:900px){#passos ol{grid-template-columns:repeat(4,1fr);gap:36px;margin-top:64px}}
+#videos,#casais{padding:8vh 0 30vw}@media(min-width:760px){#videos,#casais{padding-bottom:16vw}}.gv{display:grid;gap:26px;margin-top:40px}.gv button{all:unset;cursor:pointer;display:block;position:relative;width:100%;aspect-ratio:16/9;background:#0b252c 50%/cover}.gv button::after{content:"";position:absolute;left:50%;top:50%;width:70px;height:70px;margin:-35px;border-radius:50%;background:#F5F3ECeb}.gv button::before{content:"";position:absolute;z-index:1;left:50%;top:50%;margin:-12px 0 0 -7px;border:12px solid transparent;border-left:19px solid var(--te);border-right:0}.gv iframe{width:100%;aspect-ratio:16/9;border:0;display:block}.gv p{margin-top:10px}
+@media(min-width:900px){.gv{grid-template-columns:1fr 1fr}}
+.gd{display:grid;gap:44px;margin-top:44px}.gd figure{margin:0;border-top:1px solid #12343c42;padding-top:24px}.gd blockquote{margin:0;font:400 30px/1.3 'La Belle Aurore','Segoe Script',cursive;color:#1d3f8a}.gd figcaption{margin-top:16px}@media(min-width:900px){.gd{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}}
+#duvidas{padding:8vh 0 24vw}#duvidas details{border-top:1px solid #12343c42}#duvidas details:last-child{border-bottom:1px solid #12343c42}#duvidas summary{cursor:pointer;list-style:none;padding:20px 44px 20px 0;position:relative;font:400 26px/1.2 Bellefair,Didot,Georgia,serif;-webkit-tap-highlight-color:transparent}#duvidas summary::-webkit-details-marker{display:none}#duvidas summary::before,#duvidas summary::after{content:"";position:absolute;right:6px;top:34px;width:16px;height:1.5px;background:var(--t);transition:transform .3s}#duvidas summary::after{transform:rotate(90deg)}#duvidas [open] summary::after{transform:none}#duvidas details p{padding:0 44px 24px 0;max-width:34em}
+#duvidas .l{margin-top:34px}@media(min-width:900px){#duvidas{padding-bottom:16vw}#duvidas .sec{display:grid;grid-template-columns:1fr 1.45fr;gap:6vw}#duvidas .l{margin:0}}
+#anexo{margin-top:36px;padding:18px 20px;background:#F1E6CF;max-width:36em;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px}#anexo p{font:400 27px/1.2 'La Belle Aurore','Segoe Script',cursive;color:#1d3f8a}#anexo a{padding:10px 0;text-underline-offset:4px}
+@media(min-width:1800px){.sec{max-width:78vw;padding:0}.sec h2{font-size:4.2vw}#traz dt,#passos h3,#papel h3{font-size:1.75vw}.mo b,#roteiro .nt,#folha small{font-size:.92em}.mo span,#nao,#anexo p{font-size:1.6vw}#duvidas summary{font-size:1.6vw}.op .bt{min-height:2.6em;padding:0 1.1em}#acoes .bt{min-height:3.1em;padding:0 1.6em}#folha{width:max(520px,30vw)}}
+</style>
+<section id="roteiro" class="folha cr"><i class="rg r-a"></i><div class="sec g">
+<div class="lado"><div class="in"><h2>O roteiro de vocês</h2><p>Escolham as músicas de cada momento, da chegada dos convidados à pista. O roteiro vai junto com o pedido, e Thiago já começa a conversa conhecendo vocês.</p></div>
+<div id="extra"><fieldset id="est"><legend>O som da festa</legend></fieldset>
+<div><label class="l" for="nao">Melhor não tocar</label><input id="nao" type="text" maxlength="140" autocomplete="off" placeholder="músicas ou estilos"></div>
+<div id="acoes"><a class="bt ch" href="#conversa">Enviar com o pedido</a><button class="bt" type="button" id="partilha">Montar a dois</button></div>
+<p class="nt">Em “Montar a dois”, vocês enviam um link com o roteiro para continuar juntos. Fica salvo neste aparelho, e Thiago confirma com vocês o que entra.</p></div></div>
+<div id="papel"></div></div></section>
+<dialog id="folha" aria-labelledby="ft"><header><h3 id="ft"></h3><p id="fd"></p><button type="button" id="fecha" aria-label="Fechar"></button></header><input id="busca" type="search" placeholder="Buscar música ou artista" aria-label="Buscar música ou artista" autocomplete="off" enterkeyhint="search" maxlength="80"><div id="lista" aria-live="polite"></div><footer><p id="fc"></p><button type="button" class="bt ch" id="pronto">Pronto</button></footer></dialog><div id="aviso" role="status"></div>
+
+<section id="passos" class="folha te"><i class="rg r-te"></i><div class="sec"><h2>Do primeiro contato ao grande dia</h2><ol>
+<li><h3>A conversa</h3><p>Thiago ouve a história de vocês e entende o que a música precisa dizer.</p></li>
+<li><h3>O roteiro</h3><p>A partir das escolhas de vocês, cada momento ganha a sua canção.</p></li>
+<li><h3>A proposta</h3><p>Tudo o que foi combinado chega por escrito. Com o contrato assinado, a data é de vocês.</p></li>
+<li><h3>O grande dia</h3><p>Cada música entra na hora certa. Vocês só precisam viver.</p></li></ol></div></section>
+<section id="videos" class="folha dk" hidden><i class="rg r-dk"></i><div class="sec"><h2>Thiago ao vivo</h2><div class="gv"></div></div></section>
+<section id="casais" class="folha cr" hidden><i class="rg r-a"></i><div class="sec"><h2>Quem já viveu esse dia</h2><div class="gd"></div></div></section>
+<section id="duvidas" class="folha cr"><i class="rg r-b"></i><div class="sec"><h2>Antes de vocês perguntarem</h2><div class="l">
+<details><summary>Podemos escolher as músicas?</summary><p>Sim. O repertório é alinhado com vocês, momento por momento. Comecem pelo <a href="#roteiro">roteiro</a> e peçam qualquer música: Thiago confirma o que entra e sugere caminhos.</p></details>
+<details><summary>Thiago toca na cerimônia e na festa?</summary><p>Sim. Ele pode acompanhar a cerimônia, a recepção e a festa. Na cerimônia, a base é voz e violão ou piano, com saxofone ou violino. Na festa, ele toca com a banda.</p></details>
+<details><summary>A cerimônia pode ser só instrumental?</summary><p>Pode. Também dá para mesclar voz e instrumental, com a Marcha Nupcial no estilo clássico, se vocês quiserem.</p></details>
+<details><summary>Que estilos ele toca?</summary><p>MPB, samba, samba rock, forró, axé, reggae, pop rock nacional e surf music. O clima vai do suave ao dançante, conforme o momento.</p></details>
+<details><summary>E depois do show, a festa continua?</summary><p>Se vocês quiserem, um DJ parceiro, especialista em casamentos, faz a passagem do som ao vivo para a pista.</p></details>
+<details><summary>Quanto custa?</summary><p>Depende dos momentos escolhidos, do local e da estrutura de som. Contem como será o dia, e a proposta chega sob medida.</p></details>
+<details><summary>Como reservamos a data?</summary><p>Enviem o pedido com a data e o local. Depois da conversa e da proposta, a data é reservada com o contrato assinado.</p></details></div></div></section>
+
 </main>
 
 <style>
@@ -156,11 +233,12 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 /* monitor grande */
 @media(min-width:1800px){body{font-size:1.05vw}.bt{font-size:1em;min-height:3em;padding:0 1.6em}#hero .ct{font-size:1em}#abre h2{font-size:2.8vw}#abre .selo{max-width:none}#abre .top .bt{min-height:2.9em}#fala p{max-width:62vw;font-size:3.8vw}#mesa{width:58vw}#dia h2{font-size:5.9vw}#dia .tx p{font-size:1.3vw}#bio,#nomes-l .in{max-width:78vw;padding-left:0;padding-right:0}#bio .fo{max-width:none}#bio h2{font-size:4.3vw}#bio p{font-size:1.1em}#bio .mao{font-size:1.9em}#nomes-l h2{font-size:4.2vw}#nomes-l .imp{right:0;width:20vw;max-width:none}#nomes-l ul{padding-right:25vw;gap:0 3vw}#nomes-l li{font-size:2.9vw}#nomes-l small{font-size:.92em;font-size:1vw}#conversa form,#conversa footer{max-width:66vw;padding-left:0;padding-right:0}#conversa h2{font-size:4.2vw}#frase{font-size:2.6vw}#ops legend{font-size:1.1em}#ops .bt{min-height:2.8em;padding:0 1.3em}#conversa .env .bt{font-size:1.1em;min-height:3.2em;padding:0 2.2em}#conversa .env p{font-size:.9em}}
 </style>
-<section id="fim" class="cenario" data-k="1" aria-hidden="true"><i class="rg r-dk vira" style="z-index:3"></i>
+<section id="fim" class="cenario" data-k="1" aria-hidden="true"><i class="rg r-b vira" style="z-index:3"></i>
 <picture><source media="(orientation:landscape)" srcset="img/fundo-l.webp"><img src="img/fundo-v.webp" loading="lazy" alt=""></picture><picture><source media="(orientation:landscape)" srcset="img/thiago-l.webp"><img class="eu" src="img/thiago-v.webp" loading="lazy" alt=""></picture></section>
 <section id="conversa" class="folha cr"><i class="rg r-a"></i><img class="selo" src="img/selo.webp" loading="lazy" width="680" height="680" alt="">
 <form id="form"><h2>O dia de vocês</h2><p id="frase" class="d">Somos <input type="text" id="nomes" placeholder="seus nomes" aria-label="Seus nomes" autocomplete="off" maxlength="60"> e vamos casar em <span class="jn"><input type="text" id="quando" placeholder="data" aria-label="Data do casamento" autocomplete="off" maxlength="30" style="--w:4.6em">,</span> <span class="jn">em <input type="text" id="local" placeholder="cidade" aria-label="Cidade ou local" autocomplete="off" maxlength="60"></span></p>
 <fieldset id="ops"><legend>Queremos música na</legend><label for="o1"><input type="checkbox" id="o1" value="na cerimônia"><span class="bt">Cerimônia</span></label><label for="o2"><input type="checkbox" id="o2" value="na recepção"><span class="bt">Recepção</span></label><label for="o3"><input type="checkbox" id="o3" value="na festa"><span class="bt">Festa</span></label></fieldset>
+<div id="anexo"><p id="ax"></p><a href="#roteiro" id="al"></a></div>
 <div class="env"><a class="bt ch" id="zap" target="_blank" rel="noopener" href="https://wa.me/5541984628339">Conversar com Thiago</a><p>Abre o WhatsApp com a mensagem pronta. Para eventos corporativos, 15 anos e aniversários, <a href="https://wa.me/5541984628339?text=Ol%C3%A1%2C%20Thiago!%20Vi%20o%20seu%20site%20e%20quero%20conversar%20sobre%20um%20evento." target="_blank" rel="noopener">fale por aqui</a>.</p></div></form>
 <footer><a href="https://www.instagram.com/thiagocaversan" target="_blank" rel="noopener">@thiagocaversan</a><a href="mailto:contato@thiagocaversan.com.br">contato@thiagocaversan.com.br</a><a href="https://wa.me/5541984628339" target="_blank" rel="noopener">(41) 98462-8339</a></footer>
 </section>
@@ -171,14 +249,68 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sua=x=>x*x*(3-2*x);
 const topo=e=>e.getBoundingClientRect().top;
 
+
+/* ===== CONTEÚDO PARA PREENCHER: as seções só aparecem quando houver itens =====
+   VIDEOS: {id:'código do YouTube', t:'Título', d:'Onde e quando'}
+   CASAIS: {texto:'Depoimento', nome:'Nomes do casal', info:'Local e ano'} */
+const VIDEOS=[],CASAIS=[];
+/* roteiro: momentos e ideias para começar */
+const MOM=[
+['Cerimônia',[
+['chegada','Chegada dos convidados','O primeiro clima do dia.',3,[['Banana Pancakes','Jack Johnson'],['Velha Infância','Tribalistas'],['Is This Love','Bob Marley & The Wailers'],['Sunday Morning','Maroon 5']]],
+['padrinhos','Entrada dos padrinhos','Leve, para abrir o caminho.',3,[['Here Comes the Sun','The Beatles'],['Anunciação','Alceu Valença'],['Viva la Vida','Coldplay'],['Home','Edward Sharpe & The Magnetic Zeros']]],
+['altar','Quem espera no altar','A primeira entrada.',2,[['Stand by Me','Ben E. King'],['De Janeiro a Janeiro','Roberta Campos'],['Better Together','Jack Johnson'],['Yellow','Coldplay']]],
+['entrada','A entrada mais esperada','A música que todos vão lembrar.',2,[['A Thousand Years','Christina Perri'],['Turning Page','Sleeping At Last'],['Amor I Love You','Marisa Monte'],['Marcha Nupcial','Mendelssohn']]],
+['aliancas','Alianças','Delicada, quase um sussurro.',2,[["Can't Help Falling in Love",'Elvis Presley'],['Pra Você Guardei o Amor','Nando Reis'],['Trevo (Tu)','ANAVITÓRIA'],['Perfect','Ed Sheeran']]],
+['saida','Saída dos noivos','Pura alegria.',2,[["I'm Yours",'Jason Mraz'],['Three Little Birds','Bob Marley & The Wailers'],['O Sol','Vitor Kley'],["Signed, Sealed, Delivered",'Stevie Wonder']]]]],
+['Recepção',[
+['brinde','Primeiro brinde','Para conversar, rir e brindar.',4,[['Mas Que Nada','Sérgio Mendes'],['Vamos Fugir','Gilberto Gil'],['Upside Down','Jack Johnson'],['Chega de Saudade','João Gilberto']]]]],
+['Festa',[
+['danca','A dança dos dois','Um abraço em forma de música.',2,[['At Last','Etta James'],['Thinking Out Loud','Ed Sheeran'],['Como É Grande o Meu Amor por Você','Roberto Carlos'],['Eu Sei Que Vou Te Amar','Tom Jobim']]],
+['pista','Não pode faltar na pista','As que fazem todo mundo cantar.',12,[['Não Quero Dinheiro (Só Quero Amar)','Tim Maia'],['País Tropical','Jorge Ben Jor'],['Could You Be Loved','Bob Marley & The Wailers'],['Anna Júlia','Los Hermanos'],['O Descobridor dos Sete Mares','Tim Maia']]]]]];
+const EST=['MPB','Samba','Samba rock','Forró','Axé','Reggae','Pop rock nacional','Surf music'],TODOS=MOM.flatMap(m=>m[1].map(x=>({id:x[0],n:x[1],d:x[2],max:x[3],s:x[4],g:m[0]}))),ZAPG={'Cerimônia':'#o1','Recepção':'#o2','Festa':'#o3'};
+const txt=(v,n)=>typeof v==='string'?v.replace(/\s+/g,' ').trim().slice(0,n):'';
+const limpa=o=>{const R={m:{},e:[],n:'',c:false};if(o&&typeof o==='object'){for(const t of TODOS){const l=Array.isArray(o.m?.[t.id])?o.m[t.id]:[];const k=l.filter(Array.isArray).map(x=>[txt(x[0],90),txt(x[1],70)]).filter(x=>x[0]).slice(0,t.max);if(k.length)R.m[t.id]=k}R.e=EST.filter(e=>Array.isArray(o.e)&&o.e.includes(e));R.n=txt(o.n,140);R.c=o.c===true}return R};
+let RO=limpa(),veio=false;try{RO=limpa(JSON.parse(localStorage.getItem('roteiro')||'null'))}catch{}
+if(location.hash.startsWith('#r=')){try{const b=atob(location.hash.slice(3).replace(/-/g,'+').replace(/_/g,'/'));RO=limpa(JSON.parse(new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0)))));veio=true}catch{}history.replaceState(null,'',location.pathname+location.search)}
+const qt=()=>Object.values(RO.m).reduce((a,l)=>a+l.length,0),tem=()=>qt()||RO.e.length||RO.n||RO.c,nm=x=>x[1]?`${x[0]} (${x[1]})`:x[0];
+function textoRoteiro(){if(!tem())return'';let o='\n\n*Nosso roteiro*';for(const[g,ms]of MOM){const l=ms.filter(x=>RO.m[x[0]]);if(l.length)o+=`\n\n_${g}_`+l.map(x=>`\n${x[1]}: ${RO.m[x[0]].map(nm).join(', ')}`).join('')}if(RO.c)o+='\n\nQueremos saber mais sobre a canção só nossa.';if(RO.e.length)o+=`\n\nSom da festa: ${RO.e.join(', ')}`;if(RO.n)o+=`\nMelhor não tocar: ${RO.n}`;return o}
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const papel=$('#papel');
+function desenha(){papel.replaceChildren();for(const[g,ms]of MOM){papel.append(el('h3','',g));const u=el('ul');for(const x of ms){const l=RO.m[x[0]],b=el('button','mo'+(l?' ok':''));b.type='button';b.dataset.m=x[0];b.append(el('b','',x[1]));if(l)l.forEach(k=>b.append(el('span','',k[1]?`${k[0]}, ${k[1]}`:k[0])));else b.append(el('span','v','escolher'));b.append(el('i'));b.onclick=()=>abre(x[0]);const li=el('li');li.append(b);u.append(li)}papel.append(u)}
+ const u=el('ul'),li=el('li'),b=el('button','mo'+(RO.c?' ok':''));papel.append(el('h3','','E mais uma'));b.type='button';b.setAttribute('aria-pressed',RO.c);b.append(el('b','','Uma canção só de vocês, escrita com a sua história'),el('span',RO.c?'':'v',RO.c?'queremos saber mais':'quero saber mais'),el('i'));b.onclick=()=>{RO.c=!RO.c;muda();papel.lastChild.querySelector('button').focus({preventScroll:true})};li.append(b);u.append(li);papel.append(u)}
+function muda(){try{localStorage.setItem('roteiro',JSON.stringify(RO))}catch{}desenha();const n=qt();$('#ax').textContent=n?`Roteiro com ${n} ${n>1?'músicas':'música'} vai junto`:tem()?'O roteiro de vocês vai junto':'E a trilha de vocês?';$('#al').textContent=tem()?'Rever o roteiro':'Montar o roteiro';msg()}
+EST.forEach((e,i)=>{const l=el('label','op'),c=el('input');c.type='checkbox';c.value=e;c.checked=RO.e.includes(e);c.onchange=()=>{RO.e=$$('#est input:checked').map(x=>x.value);muda()};l.append(c,el('span','bt',e));$('#est').append(l)});
+$('#nao').value=RO.n;$('#nao').addEventListener('input',e=>{RO.n=txt(e.target.value,140);muda()});
+/* folha de escolha, busca e prévia */
+const fo=$('#folha'),bu=$('#busca'),li=$('#lista'),som=new Audio();som.preload='none';let at=null,bt=null,ped=0,tmp;const ach={};
+const para=()=>{som.pause();bt?.classList.remove('on','cg');bt=null};som.onended=para;
+const procura=q=>ach[q.toLowerCase()]??=fetch('/api/musica?q='+encodeURIComponent(q)).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete ach[q.toLowerCase()];throw e});
+function item(x){const d=el('div','it'),b=el('button'),l=RO.m[at.id]||[],ja=l.some(k=>k[0]===x.t&&k[1]===x.a);b.type='button';d.classList.toggle('ja',ja);b.setAttribute('aria-pressed',ja);b.append(el('b','',x.t));if(x.a)b.append(el('small','',x.a));b.onclick=()=>{const l=RO.m[at.id]||[],i=l.findIndex(k=>k[0]===x.t&&k[1]===x.a);if(i>=0)l.splice(i,1);else if(l.length>=at.max){if(at.max>4){avisa(`Aqui cabem até ${at.max} músicas.`);return}l.shift();l.push([x.t,x.a])}else l.push([x.t,x.a]);if(l.length)RO.m[at.id]=l;else delete RO.m[at.id];if(l.length&&i<0)$(ZAPG[at.g]).checked=true;muda();pinta();[...li.querySelectorAll('.it>button:first-child')].find(e=>e.textContent===b.textContent)?.focus({preventScroll:true})};d.append(b);
+ if(x.a){const p=el('div','pv'),k=el('button','pl');k.type='button';k.setAttribute('aria-label',`Ouvir um trecho de ${x.t}`);const lk=u=>{if(!u||!/^https:\/\/[a-z.]*apple\.com\//.test(u)||p.querySelector('a'))return;const a=el('a','','Apple Music');a.href=u;a.target='_blank';a.rel='noopener';p.prepend(a)};if(x.u)lk(x.u);if(x.p==='')k.classList.add('sem');
+  k.onclick=async()=>{if(k.classList.contains('sem'))return;if(bt===k){para();return}para();bt=k;k.classList.add('cg');try{if(!x.p){const r=await procura(`${x.t} ${x.a}`),m=r.find(y=>y.p);if(!m)throw 0;x.p=m.p;x.u=m.u}if(bt!==k)return;lk(x.u);som.src=x.p;await som.play();k.classList.remove('cg');k.classList.add('on')}catch(e){if(bt===k)para();if(e?.name!=='AbortError'){if(e?.name!=='NotAllowedError')k.classList.add('sem');avisa(e?.name==='NotAllowedError'?'Toquem de novo para ouvir.':'Sem prévia para esta música agora. Vocês podem escolhê-la mesmo assim.')}}};p.append(k);d.append(p)}return d}
+let mostra=[];
+function pinta(){para();const l=RO.m[at.id]||[],q=bu.value.trim(),no=[];if(l.length){no.push(el('h4','','Escolhidas para este momento'),...l.map(k=>item(mostra.find(m=>m.t===k[0]&&m.a===k[1])||{t:k[0],a:k[1]})))}
+ const fora=x=>!l.some(k=>k[0]===x.t&&k[1]===x.a);if(q){const r=mostra.filter(fora);if(r.length)no.push(el('h4','','Resultados'),...r.map(item));if(fora({t:q,a:''}))no.push(el('h4','','Não achou? Escrevam do jeito de vocês'),item({t:q,a:''}))}else no.push(el('h4','','Ideias para começar'),...at.s.map(s=>({t:s[0],a:s[1]})).filter(fora).map(item));
+ li.replaceChildren(...no);$('#fc').textContent=l.length?`${l.length} de até ${at.max}`:`Até ${at.max} músicas`}
+function abre(id){at=TODOS.find(t=>t.id===id);$('#ft').textContent=at.n;$('#fd').textContent=at.d;bu.value='';mostra=[];ped++;pinta();li.scrollTop=0;fo.showModal();document.documentElement.style.overflow='hidden';if(matchMedia('(pointer:fine)').matches)bu.focus();else $('#ft').focus?.()}
+fo.addEventListener('close',()=>{para();document.documentElement.style.overflow='';if(at)papel.querySelector(`[data-m="${at.id}"]`)?.focus({preventScroll:true})});$('#fecha').onclick=$('#pronto').onclick=()=>fo.close();fo.addEventListener('click',e=>{if(e.target===fo){const r=fo.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)fo.close()}});
+bu.addEventListener('input',()=>{clearTimeout(tmp);const q=bu.value.trim(),n=++ped;if(q.length<3){mostra=[];pinta();return}tmp=setTimeout(async()=>{try{const r=await procura(q);if(n!==ped)return;const v=new Set;mostra=r.filter(x=>{const c=(x.t+x.a).toLowerCase();return v.has(c)?false:v.add(c)}).map(x=>({...x}))}catch{if(n!==ped)return;mostra=[]}pinta()},450)});bu.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();bu.blur()}});
+let ta;function avisa(t){const a=$('#aviso');(fo.open?fo:document.body).append(a);a.textContent=t;requestAnimationFrame(()=>a.classList.add('on'));clearTimeout(ta);ta=setTimeout(()=>a.classList.remove('on'),3800)}
+$('#partilha').onclick=async()=>{const b=btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(RO)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''),url=location.origin+location.pathname+'#r='+b;try{if(navigator.share&&matchMedia('(pointer:coarse)').matches)await navigator.share({title:'O roteiro de vocês',text:'Comecei o roteiro das nossas músicas. Continua comigo?',url});else{await navigator.clipboard.writeText(url);avisa('Link copiado. É só enviar para o seu amor.')}}catch(e){if(e?.name!=='AbortError')prompt('Copiem o link do roteiro:',url)}};
+for(const t of TODOS)if(RO.m[t.id])$(ZAPG[t.g]).checked=true;muda();if(veio){$('#nao').value=RO.n;setTimeout(()=>{$('#roteiro').scrollIntoView();avisa('Roteiro recebido. Continuem daqui.')},500)}
+/* vídeos e depoimentos */
+if(VIDEOS.length){$('#videos').hidden=false;VIDEOS.forEach(v=>{const d=el('div'),b=el('button');b.type='button';b.setAttribute('aria-label','Assistir: '+v.t);b.style.backgroundImage=`url(https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/hqdefault.jpg)`;b.onclick=()=>{const f=el('iframe');f.src=`https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.id)}?autoplay=1`;f.allow='autoplay; fullscreen';f.title=v.t;b.replaceWith(f)};d.append(b,el('p','',v.d?`${v.t}. ${v.d}`:v.t));$('.gv').append(d)})}
+if(CASAIS.length){$('#casais').hidden=false;CASAIS.forEach(c=>{const f=el('figure');f.append(el('blockquote','',c.texto),el('figcaption','',c.info?`${c.nome}, ${c.info}`:c.nome));$('.gd').append(f)})}
+
 /* mensagem */
-const msg=()=>{const v=i=>$(i).value.trim(),o=$$('#ops input:checked').map(e=>e.value),s=['Olá, Thiago! Vi o seu site e queremos conversar sobre o nosso casamento.'];
- if(v('#nomes'))s.push(`Somos ${v('#nomes')}.`);if(v('#quando'))s.push(`Data: ${v('#quando')}.`);if(v('#local'))s.push(`Local: ${v('#local')}.`);if(o.length)s.push(`Queremos música ${o.length<2?o[0]:o.slice(0,-1).join(', ')+' e '+o.at(-1)}.`);$('#zap').href='https://wa.me/5541984628339?text='+encodeURIComponent(s.join(' '))};
+function msg(){const v=i=>$(i).value.trim(),o=$$('#ops input:checked').map(e=>e.value),s=['Olá, Thiago! Vi o seu site e queremos conversar sobre o nosso casamento.'];
+ if(v('#nomes'))s.push(`Somos ${v('#nomes')}.`);if(v('#quando'))s.push(`Data: ${v('#quando')}.`);if(v('#local'))s.push(`Local: ${v('#local')}.`);if(o.length)s.push(`Queremos música ${o.length<2?o[0]:o.slice(0,-1).join(', ')+' e '+o.at(-1)}.`);$('#zap').href='https://wa.me/5541984628339?text='+encodeURIComponent(s.join(' ')+textoRoteiro())};
 const reg=document.createElement('span');reg.style.cssText='position:fixed;left:0;top:0;visibility:hidden;white-space:pre;font:inherit;letter-spacing:inherit';$('#frase').append(reg);
 const larg=e=>{reg.style.font=getComputedStyle(e).font;reg.textContent=e.value||e.placeholder;e.style.setProperty('--w',reg.offsetWidth+26+'px')};const lg=()=>$$('#frase input').forEach(larg);lg();document.fonts?.ready.then(lg);
 $('#form').addEventListener('input',e=>{if(e.target.type==='text')larg(e.target);msg()});$('#form').addEventListener('change',msg);$('#form').addEventListener('submit',e=>e.preventDefault());msg();
-$$('a[href="#conversa"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$('#conversa').scrollIntoView({behavior:calmo?'auto':'smooth'})}));
-const viu=new Set(['abre']),ob=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?viu.add(e.target.id):viu.delete(e.target.id);$('#fixo').classList.toggle('on',!viu.size)},{rootMargin:'0px 0px -12% 0px'});['#hero','#conversa','#dia'].forEach(i=>ob.observe($(i)));viu.delete('abre');
+$$('a[href="#conversa"],a[href="#roteiro"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$(a.getAttribute('href')).scrollIntoView({behavior:calmo?'auto':'smooth'})}));
+const viu=new Set(['abre']),ob=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?viu.add(e.target.id):viu.delete(e.target.id);$('#fixo').classList.toggle('on',!viu.size)},{rootMargin:'0px 0px -12% 0px'});['#hero','#conversa','#dia','#roteiro'].forEach(i=>ob.observe($(i)));viu.delete('abre');
 
 /* palavras que acendem com a rolagem */
 const fala=$('#fala p');fala.innerHTML=fala.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');const pal=[...fala.children];
