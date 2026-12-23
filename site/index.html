@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#0B252C">
 <meta property="og:type" content="website"><meta property="og:title" content="Thiago Caversan"><meta property="og:description" content="Música ao vivo para casamentos"><meta property="og:image" content="https://thiagocaversan.vercel.app/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
-<link rel="preload" as="image" href="img/fundo.webp"><link rel="preload" as="image" href="img/thiago.webp">
+<link rel="preload" as="image" href="img/fundo.webp" media="(orientation:portrait)"><link rel="preload" as="image" href="img/thiago.webp" media="(orientation:portrait)"><link rel="preload" as="image" href="img/fundo-w.webp" media="(orientation:landscape)"><link rel="preload" as="image" href="img/thiago-w.webp" media="(orientation:landscape)">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bellefair&family=Jost:wght@300..500&family=La+Belle+Aurore&display=swap">
 <style>
@@ -38,7 +38,7 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 
 <style>
 .cenario{position:relative;height:100vh;height:100svh;min-height:300px;overflow:hidden;background:#8d7168}
-.cenario>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 47%;pointer-events:none;transform-origin:50% 100%;will-change:transform}
+.cenario img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 47%;pointer-events:none;transform-origin:50% 100%;will-change:transform}
 .ceu{position:absolute;inset:0;background:linear-gradient(#04191d52,#04191d00 42%)}
 #hero{height:170vh;height:170svh}#hero .cenario{position:sticky;top:0;touch-action:pan-y}
 #hero h1{position:absolute;left:0;right:0;top:0;text-align:center;font-size:17.7vw;line-height:.88;letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap;will-change:transform}
@@ -48,19 +48,19 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 /* a folha sobe por cima da foto */
 #abre{display:flow-root;margin-top:-82vh;margin-top:calc(-70svh - max(11svh,86px))}
 #abre .top{position:relative;z-index:1;margin-top:-10vw;display:flex;justify-content:flex-end;padding:0 var(--g);min-height:14svh;align-items:flex-start}
-#abre .top div{width:calc(100% - 38vw);padding-left:12px}#abre h2{font-size:clamp(26px,7.7vw,68px);line-height:1.04;white-space:nowrap}
+#abre .top div{width:calc(100% - 38vw);padding-left:12px}#abre h2{font-size:clamp(23px,6.6vw,54px);line-height:1.04;white-space:nowrap}
 #abre .top .bt{margin-top:12px;min-height:44px;padding:0 24px}
 #abre .selo{position:absolute;width:32vw;max-width:290px;left:3vw;top:-19vw;transform:rotate(-5deg);z-index:1}
-#fala{padding:15vh var(--g) 12vh}#fala p{max-width:1080px;margin:auto;font-size:clamp(38px,6.2vw,88px);line-height:1.08;text-align:center;text-wrap:balance}#fala span{transition:opacity .35s linear}
-@media(min-width:760px),(orientation:landscape){.cenario>img{object-position:50% 43.5%}#abre{margin-top:calc(-70svh - max(7svh,54px))}#abre .top{min-height:10svh;margin-top:-4.9vw}#abre h2{font-size:clamp(32px,3.6vw,64px)}#abre .top div{width:auto;display:flex;align-items:center;gap:48px}#abre .top .bt{margin:0}#abre .selo{width:14vw;left:7vw;top:-10.4vw}#hero .ct{font-size:18px}}
+#fala{padding:15vh var(--g) 12vh}#fala p{max-width:1080px;margin:auto;font-size:clamp(32px,4.7vw,66px);line-height:1.08;text-align:center;text-wrap:balance}#fala span{transition:opacity .35s linear}
+@media(min-width:760px),(orientation:landscape){.cenario img{object-position:50% 43.5%}#abre{margin-top:calc(-70svh - max(7svh,54px))}#abre .top{min-height:10svh;margin-top:-4.9vw}#abre h2{font-size:clamp(27px,2.8vw,48px)}#abre .top div{width:auto;display:flex;align-items:center;gap:48px}#abre .top .bt{margin:0}#abre .selo{width:14vw;left:7vw;top:-10.4vw}#hero .ct{font-size:18px}}
 @media(orientation:landscape){#hero h1{font-size:10.2vw}#hero h1 br{display:none}}
 #mesa{position:relative;width:min(100%,1120px);margin:auto;aspect-ratio:1060/960}
 #dentro{position:relative;padding-bottom:12vw}@media(min-width:760px){#dentro{padding-bottom:3vw}}
 </style>
 <header id="hero"><div class="cenario" data-k="0">
-<img src="img/fundo.webp" width="1205" height="2205" alt="" fetchpriority="high"><div class="ceu"></div>
+<picture><source media="(orientation:landscape)" srcset="img/fundo-w.webp"><img src="img/fundo.webp" width="1205" height="2205" alt="" fetchpriority="high"></picture><div class="ceu"></div>
 <h1><span>Thiago</span><br> <span>Caversan</span></h1>
-<img class="eu" src="img/thiago.webp" width="1205" height="2205" alt="Thiago Caversan sentado na praia ao entardecer, com o violão ao lado" fetchpriority="high">
+<picture><source media="(orientation:landscape)" srcset="img/thiago-w.webp"><img class="eu" src="img/thiago.webp" width="1205" height="2205" alt="Thiago Caversan sentado na praia ao entardecer, com o violão ao lado" fetchpriority="high"></picture>
 <div class="ct"><span>Cantor, compositor<br>e multi-instrumentista</span><span>Rio de Janeiro<br>Curitiba</span></div>
 </div></header>
 
@@ -84,11 +84,11 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 #dia canvas{position:absolute;inset:0;width:100%;height:100%}#dia .fx{position:absolute;left:0;top:0;width:100%;height:60%;object-fit:cover}
 #dia .tx{position:absolute;left:var(--g);right:var(--g);top:67%;transition:opacity .3s,visibility .3s,transform .3s;opacity:0;visibility:hidden;transform:translateY(16px)}
 #dia .tx.on{opacity:1;visibility:visible;transform:none;transition:opacity .7s,visibility 0s,transform .9s cubic-bezier(.16,1,.3,1)}#dia .tx.esc{color:var(--t)}
-#dia h2{font-size:clamp(60px,17.5vw,150px);line-height:.92;letter-spacing:-.02em;margin-left:-.03em}#dia .tx p{margin-top:14px;max-width:25em;line-height:1.42}
+#dia h2{font-size:clamp(48px,14vw,104px);line-height:.92;letter-spacing:-.02em;margin-left:-.03em}#dia .tx p{margin-top:14px;max-width:25em;line-height:1.42}
 #dia .ba{position:absolute;left:var(--g);right:var(--g);bottom:max(16px,env(safe-area-inset-bottom) + 6px);display:grid;grid-template-columns:repeat(3,1fr);gap:8px;transition:color .4s}#dia .ba.esc{color:var(--t)}
 #dia .ba button{all:unset;cursor:pointer;padding:14px 0;-webkit-tap-highlight-color:transparent}#dia .ba i{display:block;height:2px;position:relative;overflow:hidden}#dia .ba i::before,#dia .ba i::after{content:"";position:absolute;inset:0;background:currentColor;opacity:.28}#dia .ba i::after{opacity:1;transform-origin:0 0;transform:scaleX(var(--p,0))}
 #dia .ba button:focus-visible{outline:2px solid currentColor}
-@media(orientation:landscape){#dia .fx{width:53%;height:100%}#dia .tx{left:60%;right:max(5vw,24px);top:50%;transform:translateY(calc(-50% + 16px))}#dia .tx.on{transform:translateY(-50%)}#dia h2{font-size:clamp(60px,8.6vw,150px)}#dia .tx p{font-size:clamp(17px,1.5vw,23px);margin-top:22px}#dia .ba{left:60%;right:5vw;bottom:5vh}}
+@media(orientation:landscape){#dia .fx{width:53%;height:100%}#dia .tx{left:60%;right:max(5vw,24px);top:50%;transform:translateY(calc(-50% + 16px))}#dia .tx.on{transform:translateY(-50%)}#dia h2{font-size:clamp(48px,6.2vw,104px)}#dia .tx p{font-size:clamp(17px,1.5vw,23px);margin-top:22px}#dia .ba{left:60%;right:5vw;bottom:5vh}}
 </style>
 <section id="dia" aria-label="Os momentos do casamento"><i class="rg r-a vira" style="z-index:3"></i><div class="tela">
 <img class="fx" src="img/m-cer.webp" loading="lazy" alt="Thiago tocando violão"><canvas aria-hidden="true"></canvas>
@@ -102,16 +102,16 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 #rio{--h:22.95vw;--k:url(img/t-x-m-k.webp);position:relative;z-index:2;height:122vh;height:122svh;margin-top:calc(var(--h)*-1);overflow:hidden;-webkit-mask:var(--k) 0 0/100% var(--h) no-repeat,linear-gradient(#000 0 0) 0 100%/100% calc(100% - var(--h) + 1px) no-repeat;mask:var(--k) 0 0/100% var(--h) no-repeat,linear-gradient(#000 0 0) 0 100%/100% calc(100% - var(--h) + 1px) no-repeat}#rio .rm{position:absolute;z-index:2;left:0;top:0;width:100%;height:var(--h);background:url(img/t-x-m-r.webp) 0 0/100% 100%}@media(min-width:760px),(orientation:landscape){#rio{--h:11.797vw;--k:url(img/t-x-k.webp)}#rio .rm{background-image:url(img/t-x-r.webp)}}#rio img{width:100%;height:118%;object-fit:cover;object-position:46% 50%;will-change:transform}
 #bio{padding:8vh var(--g) 16vh;max-width:1400px;margin:auto;display:grid;gap:44px}
 #bio .fo{position:relative;aspect-ratio:760/720;width:100%;max-width:640px;margin:auto}
-#bio h2{font-size:clamp(48px,6.4vw,104px);line-height:1;text-wrap:balance}#bio p{max-width:31em;font-size:20px;margin-top:28px}#bio .mao{text-wrap:balance;font-size:34px;line-height:1.25;margin-top:34px}
+#bio h2{font-size:clamp(38px,4.7vw,74px);line-height:1;text-wrap:balance}#bio p{max-width:31em;font-size:20px;margin-top:28px}#bio .mao{text-wrap:balance;font-size:34px;line-height:1.25;margin-top:34px}
 @media(min-width:900px){#bio{grid-template-columns:1fr 1.1fr;gap:6vw;align-items:center}#bio .fo{order:2}}
 #nomes-l{position:relative;padding:9vh 0 12vw}#nomes-l .in{max-width:1400px;margin:auto;padding:0 var(--g);position:relative}
-#nomes-l h2{font-size:clamp(30px,9.4vw,56px);line-height:1;padding-right:43vw}
+#nomes-l h2{font-size:clamp(27px,8.2vw,48px);line-height:1;padding-right:43vw}
 #nomes-l .imp{right:2vw;top:-7vh;width:41vw;max-width:360px;left:auto}
-#nomes-l ul{list-style:none;margin:13vw 0 0;padding:0}#nomes-l li{white-space:nowrap;font-family:Bellefair,Didot,Georgia,serif;font-size:clamp(44px,7.4vw,104px);line-height:1.04;letter-spacing:-.015em;border-top:1px solid #ffffff38;padding:.2em 0 .16em}
+#nomes-l ul{list-style:none;margin:13vw 0 0;padding:0}#nomes-l li{white-space:nowrap;font-family:Bellefair,Didot,Georgia,serif;font-size:clamp(35px,6vw,60px);line-height:1.04;letter-spacing:-.015em;border-top:1px solid #ffffff38;padding:.2em 0 .16em}
 #nomes-l small{display:block;font:400 17px/1.4 Jost,Arial,sans-serif;letter-spacing:0;color:#B9C8C8}
 #mais{display:grid;gap:22px;margin-top:0;border-top:1px solid #ffffff38;padding-top:30px}
-@media(min-width:760px){#nomes-l{padding-bottom:4vw}#nomes-l h2 br{display:none}#nomes-l h2{padding-right:0;white-space:nowrap;font-size:clamp(40px,6vw,96px)}#nomes-l ul{margin-top:70px;padding-right:420px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}#nomes-l li{font-size:clamp(44px,4.3vw,68px);min-height:2.5em}#nomes-l .imp{right:var(--g)}#mais{grid-template-columns:repeat(3,1fr);gap:48px;margin-top:40px}}
-@media(min-width:760px) and (max-width:1100px) and (min-height:501px){#nomes-l .imp{width:27vw}#nomes-l ul{padding-right:31vw;margin-top:60px;gap:0 28px}#nomes-l li{font-size:4.2vw}}
+@media(min-width:760px){#nomes-l{padding-bottom:4vw}#nomes-l h2 br{display:none}#nomes-l h2{padding-right:0;white-space:nowrap;font-size:clamp(38px,4.7vw,74px)}#nomes-l ul{margin-top:70px;padding-right:420px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}#nomes-l li{font-size:clamp(36px,3.4vw,54px);min-height:2.5em}#nomes-l .imp{right:var(--g)}#mais{grid-template-columns:repeat(3,1fr);gap:48px;margin-top:40px}}
+@media(min-width:760px) and (max-width:1100px) and (min-height:501px){#nomes-l .imp{width:27vw}#nomes-l ul{padding-right:31vw;margin-top:60px;gap:0 28px}#nomes-l li{font-size:3.7vw}}
 </style>
 <section id="rio"><i class="rm"></i><picture><source media="(orientation:landscape)" srcset="img/rio.webp"><img src="img/rio-m.webp" loading="lazy" width="1080" height="1749" alt="Thiago caminha pela areia com o violão na mão, diante do mar e de uma montanha"></picture></section>
 <section class="folha cr"><i class="rg r-b"></i><div id="bio"><div class="fo">
@@ -128,8 +128,8 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 <style>
 #conversa{padding:26px 0 0;scroll-margin-top:26vw}
 #conversa .selo{position:absolute;width:31vw;max-width:230px;right:5vw;top:-23vw;transform:rotate(7deg)}@media(min-width:760px),(orientation:landscape){#conversa{scroll-margin-top:12vw}#conversa .selo{top:-12vw;right:9vw;width:17vw}}
-#conversa form{padding:0 var(--g) 40px;max-width:1240px;margin:auto}#conversa h2{font-size:clamp(40px,12.3vw,56px);line-height:1}@media(min-width:760px){#conversa h2{font-size:clamp(48px,7vw,104px)}}
-#frase{font-size:clamp(33px,4.6vw,64px);line-height:1.42;margin-top:36px}
+#conversa form{padding:0 var(--g) 40px;max-width:1240px;margin:auto}#conversa h2{font-size:clamp(36px,10.4vw,50px);line-height:1}@media(min-width:760px){#conversa h2{font-size:clamp(42px,4.9vw,76px)}}
+#frase{font-size:clamp(28px,3.4vw,48px);line-height:1.42;margin-top:36px}
 #frase .jn{white-space:nowrap}#frase input[type=text]{width:var(--w,5em);max-width:100%;border:0;border-bottom:1.5px solid #12343c80;border-radius:0;background:none;color:#1d3f8a;font:400 1.02em/1.1 'La Belle Aurore','Segoe Script',cursive;letter-spacing:0;padding:.12em .1em 0;margin:0;-webkit-appearance:none;appearance:none}
 #frase input::placeholder{color:#12343c8c;opacity:1}#frase input:focus{outline:0;border-bottom:2.5px solid var(--t)}
 #ops{border:0;margin:38px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}#ops legend{padding:0;margin-bottom:14px;font-size:20px}
@@ -145,17 +145,19 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img,canvas{display:block}
 
 @media(min-width:760px) and (max-width:1100px) and (min-height:501px){#abre .top{margin-top:-2.6vw}#abre{margin-top:calc(-70svh - max(7svh,66px))}}
 /* celular baixo */
-@media(max-height:660px) and (orientation:portrait){#dia .tx{top:65%}#dia h2{font-size:15vw}#dia .tx p{font-size:16px;line-height:1.36;margin-top:8px}#dia .ba{bottom:0}}
+@media(max-height:660px) and (orientation:portrait){#dia .tx{top:65%}#dia h2{font-size:13vw}#dia .tx p{font-size:16px;line-height:1.36;margin-top:8px}#dia .ba{bottom:0}}
 @media(max-width:350px){#conversa .env .bt{padding:0 10px;white-space:nowrap}#ops .bt{padding:0 15px}#ops{gap:8px}}
 /* celular deitado */
-@media(orientation:landscape) and (max-height:500px){.cenario>img{object-position:50% 46.5%}#hero h1{font-size:8.6vw}#hero .ct{font-size:14px;top:14px}.rg.h{aspect-ratio:1440/150}#abre{margin-top:-80svh}#abre .top{margin-top:-4.4vw}#abre h2{font-size:26px}#abre .top .bt{min-height:42px}#abre .selo{width:12.5vw;top:-8.6vw}
-#dia h2{font-size:52px}#dia .tx p{font-size:16px;margin-top:10px}#dia .tx{top:44%}#dia .ba{bottom:4px}#mesa{width:min(100%,150vh)}#rio{height:170svh}#fim{height:120svh}#bio{grid-template-columns:1fr 1fr;gap:5vw;align-items:center;padding-top:6vh}#bio .fo{order:2}#bio h2{font-size:38px}#bio p{font-size:17px;margin-top:16px}#bio .mao{font-size:28px;margin-top:18px}
-#nomes-l h2{font-size:42px;white-space:nowrap}#nomes-l h2 br{display:none}#nomes-l .imp{width:27vw;top:-3vh}#nomes-l ul{padding-right:31vw;margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:0 26px}#nomes-l li{font-size:31px;min-height:0}#nomes-l small{font-size:14px;white-space:normal}#mais{grid-template-columns:repeat(3,1fr);gap:26px;font-size:16px;margin-top:34px}#conversa h2{font-size:44px}#frase{margin-top:18px}}
+@media(orientation:landscape) and (max-height:500px){.cenario img{object-position:50% 46.5%}#hero .ct{font-size:14px;top:14px}.rg.h{aspect-ratio:1440/150}#abre{margin-top:-80svh}#abre .top{margin-top:-4.4vw}#abre h2{font-size:26px}#abre .top .bt{min-height:42px}#abre .selo{width:12.5vw;top:-8.6vw}
+#dia h2{font-size:44px}#dia .tx p{font-size:16px;margin-top:10px}#dia .tx{top:44%}#dia .ba{bottom:4px}#mesa{width:min(100%,150vh)}#rio{height:170svh}#fim{height:120svh}#bio{grid-template-columns:1fr 1fr;gap:5vw;align-items:center;padding-top:6vh}#bio .fo{order:2}#bio h2{font-size:34px}#bio p{font-size:17px;margin-top:16px}#bio .mao{font-size:28px;margin-top:18px}
+#nomes-l h2{font-size:36px;white-space:nowrap}#nomes-l h2 br{display:none}#nomes-l .imp{width:27vw;top:-3vh}#nomes-l ul{padding-right:31vw;margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:0 26px}#nomes-l li{font-size:31px;min-height:0}#nomes-l small{font-size:14px;white-space:normal}#mais{grid-template-columns:repeat(3,1fr);gap:26px;font-size:16px;margin-top:34px}#conversa h2{font-size:38px}#frase{margin-top:18px}}
+/* foto panorâmica nas telas largas */
+@media(orientation:landscape){.cenario img{object-position:0 34%!important;transform-origin:20% 100%}#hero h1{font-size:7vw;text-align:left;left:14.5vw}#hero h1 br{display:none}#abre .selo{width:11.5vw;left:42vw;top:-12.2vw}}
 /* monitor grande */
-@media(min-width:1800px){body{font-size:1.05vw}.bt{font-size:1em;min-height:3em;padding:0 1.6em}#hero .ct{font-size:1em}#abre h2{font-size:3.6vw}#abre .selo{max-width:none}#abre .top .bt{min-height:2.9em}#fala p{max-width:62vw;font-size:5vw}#mesa{width:58vw}#dia h2{font-size:8.2vw}#dia .tx p{font-size:1.3vw}#bio,#nomes-l .in{max-width:78vw;padding-left:0;padding-right:0}#bio .fo{max-width:none}#bio h2{font-size:5.6vw}#bio p{font-size:1.1em}#bio .mao{font-size:1.9em}#nomes-l h2{font-size:5.4vw}#nomes-l .imp{right:0;width:20vw;max-width:none}#nomes-l ul{padding-right:25vw;gap:0 3vw}#nomes-l li{font-size:3.7vw}#nomes-l small{font-size:.92em;font-size:1vw}#conversa form,#conversa footer{max-width:66vw;padding-left:0;padding-right:0}#conversa h2{font-size:5.4vw}#frase{font-size:3.5vw}#ops legend{font-size:1.1em}#ops .bt{min-height:2.8em;padding:0 1.3em}#conversa .env .bt{font-size:1.1em;min-height:3.2em;padding:0 2.2em}#conversa .env p{font-size:.9em}}
+@media(min-width:1800px){body{font-size:1.05vw}.bt{font-size:1em;min-height:3em;padding:0 1.6em}#hero .ct{font-size:1em}#abre h2{font-size:2.8vw}#abre .selo{max-width:none}#abre .top .bt{min-height:2.9em}#fala p{max-width:62vw;font-size:3.8vw}#mesa{width:58vw}#dia h2{font-size:5.9vw}#dia .tx p{font-size:1.3vw}#bio,#nomes-l .in{max-width:78vw;padding-left:0;padding-right:0}#bio .fo{max-width:none}#bio h2{font-size:4.3vw}#bio p{font-size:1.1em}#bio .mao{font-size:1.9em}#nomes-l h2{font-size:4.2vw}#nomes-l .imp{right:0;width:20vw;max-width:none}#nomes-l ul{padding-right:25vw;gap:0 3vw}#nomes-l li{font-size:2.9vw}#nomes-l small{font-size:.92em;font-size:1vw}#conversa form,#conversa footer{max-width:66vw;padding-left:0;padding-right:0}#conversa h2{font-size:4.2vw}#frase{font-size:2.6vw}#ops legend{font-size:1.1em}#ops .bt{min-height:2.8em;padding:0 1.3em}#conversa .env .bt{font-size:1.1em;min-height:3.2em;padding:0 2.2em}#conversa .env p{font-size:.9em}}
 </style>
 <section id="fim" class="cenario" data-k="1" aria-hidden="true"><i class="rg r-dk vira" style="z-index:3"></i>
-<img src="img/fundo.webp" loading="lazy" alt=""><img class="eu" src="img/thiago.webp" loading="lazy" alt=""></section>
+<picture><source media="(orientation:landscape)" srcset="img/fundo-w.webp"><img src="img/fundo.webp" loading="lazy" alt=""></picture><picture><source media="(orientation:landscape)" srcset="img/thiago-w.webp"><img class="eu" src="img/thiago.webp" loading="lazy" alt=""></picture></section>
 <section id="conversa" class="folha cr"><i class="rg r-a"></i><img class="selo" src="img/selo.webp" loading="lazy" width="680" height="680" alt="">
 <form id="form"><h2>O dia de vocês</h2><p id="frase" class="d">Somos <input type="text" id="nomes" placeholder="seus nomes" aria-label="Seus nomes" autocomplete="off" maxlength="60"> e vamos casar em <span class="jn"><input type="text" id="quando" placeholder="data" aria-label="Data do casamento" autocomplete="off" maxlength="30" style="--w:4.6em">,</span> <span class="jn">em <input type="text" id="local" placeholder="cidade" aria-label="Cidade ou local" autocomplete="off" maxlength="60"></span></p>
 <fieldset id="ops"><legend>Queremos música na</legend><label for="o1"><input type="checkbox" id="o1" value="na cerimônia"><span class="bt">Cerimônia</span></label><label for="o2"><input type="checkbox" id="o2" value="na recepção"><span class="bt">Recepção</span></label><label for="o3"><input type="checkbox" id="o3" value="na festa"><span class="bt">Festa</span></label></fieldset>
@@ -192,12 +194,12 @@ function placa(cv,fs,un,imgs){const gl=cv.getContext('webgl',{alpha:true,antiali
  return{gl,U,tam,pinta:()=>gl.drawArrays(gl.TRIANGLES,0,3)}}
 
 /* cenário: fundo, nome e Thiago em camadas, com profundidade na rolagem */
-const AW=1205,AH=2205;
+const dt=matchMedia('(orientation:landscape)');
 const cena=$$('.cenario').map(el=>({el,cv:el.querySelector('img'),eu:el.querySelector('.eu'),k:+el.dataset.k,on:false}));
-const enq=c=>{const w=c.cv.clientWidth,hh=c.cv.clientHeight,s=Math.max(w/AW,hh/AH),py=parseFloat(getComputedStyle(c.cv).objectPosition.split(' ')[1])/100;c.h=hh;c.dy=hh/(AH*s);c.oy=(1-c.dy)*py};
+const enq=c=>{const w=c.cv.clientWidth,hh=c.cv.clientHeight,AW=dt.matches?2700:1205,AH=dt.matches?1560:2205,s=Math.max(w/AW,hh/AH),py=parseFloat(getComputedStyle(c.cv).objectPosition.split(' ')[1])/100;c.h=hh;c.ct=dt.matches?580/1560:910/2205;c.dy=hh/(AH*s);c.oy=(1-c.dy)*py};
 cena.forEach(c=>{enq(c);new ResizeObserver(()=>{enq(c);if(!c.k)nome()}).observe(c.cv);c.el.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')c.mx=e.clientX/innerWidth-.5});new IntersectionObserver(([e])=>c.on=e.isIntersecting).observe(c.el)});
 const h1=$('#hero h1');
-function nome(){const c=cena[0],y=((910/AH)-c.oy)/c.dy*c.h,f=parseFloat(getComputedStyle(h1).fontSize);c.ny=y+f*.37-h1.offsetHeight}nome();document.fonts?.ready.then(nome);
+function nome(){const c=cena[0],y=(c.ct-c.oy)/c.dy*c.h,f=parseFloat(getComputedStyle(h1).fontSize);c.ny=y+f*(dt.matches?.17:.37)-h1.offsetHeight}nome();document.fonts?.ready.then(nome);
 
 /* três momentos: cada página de papel se rasga e mostra a próxima */
 const DI=`uniform sampler2D t0,t1,t2,t3;uniform vec2 R,A0,A1,A2;uniform float P,Q,L;
